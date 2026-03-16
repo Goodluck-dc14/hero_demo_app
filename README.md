@@ -1,6 +1,6 @@
 # Hero Demo App
 
-A small Flutter app that shows how the Hero widget works—tap a colored square on the first screen and it animates over to the detail screen.
+A small Flutter app that shows how the Hero widget works, tap a colored square on the first screen and it animates over to the detail screen.
 
 ## How to run
 
